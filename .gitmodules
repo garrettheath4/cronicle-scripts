@@ -1,0 +1,3 @@
+[submodule "todoist_auto_today"]
+	path = todoist_auto_today
+	url = git@github.com:garrettheath4/todoist_auto_today.git
